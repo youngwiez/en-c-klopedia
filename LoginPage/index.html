@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Supreme Couscous</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="page-shell">
+        <main class="login-card">
+
+            <form id="login-form" class="auth-form">
+                <h2>Login</h2>
+                <label for="username">Username or email</label>
+                <input type="text" id="username" name="username" placeholder="Enter your username or email" autocomplete="username">
+
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" placeholder="Enter your password" autocomplete="current-password">
+
+                <button type="submit" class="btn-primary">Sign in</button>
+                <button type="button" id="google-signin" class="btn-google"><img src="gambar\GoogleIconSVG.svg" alt="Google" class="google-logo">Sign in with Google </button>
+                <div class="form-footer">
+                    <button type="button" id="register" class="btn-link">Register</button>
+                    <button type="button" id="show-reset" class="btn-link">Forgot password?</button>
+                </div>
+            </form>
+
+            <form id="reset-form" class="auth-form hidden">
+                <h2>Reset password</h2>
+                <p>Enter your account email and we’ll send a reset link.</p>
+
+                <label for="reset-email">Email address</label>
+                <input type="email" id="reset-email" name="reset-email" placeholder="you@example.com" autocomplete="email">
+
+                <button type="submit" class="btn-primary">Send reset link</button>
+                <button type="button" id="back-to-login" class="btn-link">Back to login</button>
+            </form>
+            <form id="register-form" class="auth-form hidden">
+                <h2>Create Account</h2>
+                <label for="reg-fullname">Username</label>
+                <input type="text" id="reg-fullname" placeholder="Enter desired username">
+
+                <label for="reg-email">Email Address</label>
+                <input type="email" id="reg-email" placeholder="you@example.com">
+
+                <label for="reg-password">Password</label>
+                <input type="password" id="reg-password" placeholder="Create a password">
+                <button type="submit" class="btn-primary">Create Account</button>
+    
+                <div class="form-footer" style="justify-content: center;">
+                <button type="button" id="back-to-login-reg" class="btn-link">Already have an account? Login</button>
+                </div>
+            </form>
+
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

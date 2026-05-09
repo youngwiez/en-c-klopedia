@@ -1,0 +1,162 @@
+/* Reset margin dan padding bawaan browser */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    /* Warna background utama biru sangat gelap */
+    background-color: #020112; 
+    /* Menambahkan efek cahaya biru di sudut seperti pada gambar */
+    background-image: 
+        radial-gradient(circle at 100% 100%, rgba(0, 85, 255, 0.15) 0%, transparent 40%),
+        radial-gradient(circle at 90% 40%, rgba(20, 50, 150, 0.1) 0%, transparent 40%);
+    color: #ffffff;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 50px;
+}
+
+/* --- HEADER --- */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0 40px 0;
+}
+
+.logo-section, .login-section {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-text {
+    font-size: 1rem;
+    font-weight: 400;
+}
+
+.login-text {
+    font-size: 1rem;
+    font-weight: 400;
+    cursor: pointer;
+}
+
+/* Ukuran placeholder gambar (bisa disesuaikan dengan gambar asli) */
+.logo-img {
+    width: 24px; 
+    height: 24px;
+    object-fit: contain;
+}
+
+.profile-img {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+}
+
+/* --- MAIN CONTENT --- */
+main {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.content-left {
+    flex: 1;
+    max-width: 600px;
+}
+
+.welcome-text {
+    color: #1e3bb3; /* Warna biru gelap teks welcome */
+    font-weight: 700;
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+.main-heading {
+    font-size: 4.5rem;
+    font-weight: 700;
+    line-height: 1.1;
+    margin-bottom: 30px;
+}
+
+.sub-text {
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.5;
+    margin-bottom: 50px;
+    word-spacing: 2px;
+}
+
+/* --- BUTTONS --- */
+.button-group {
+    display: flex;
+    gap: 20px;
+}
+
+.btn {
+    background-color: #1216a6; /* Warna biru tombol */
+    color: white;
+    border: none;
+    padding: 15px 40px;
+    border-radius: 30px; /* Membuat bentuk pil bulat */
+    font-size: 1.1rem;
+    font-weight: 400;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    min-width: 180px;
+}
+
+.btn:hover {
+    background-color: #1a1fde;
+    transform: translateY(-2px);
+}
+
+/* --- IMAGE SEBELAH KANAN --- */
+.content-right {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.hero-img {
+    max-width: 100%;
+    width: 500px; /* Sesuaikan dengan ukuran ilustrasi kepala Anda */
+    height: auto;
+    object-fit: contain;
+}
+
+/* --- RESPONSIVE DESIGN (Untuk Layar HP) --- */
+@media (max-width: 900px) {
+    main {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .content-left {
+        max-width: 100%;
+    }
+
+    .main-heading {
+        font-size: 3rem;
+    }
+
+    .button-group {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .content-right {
+        margin-top: 50px;
+        justify-content: center;
+    }
+}
