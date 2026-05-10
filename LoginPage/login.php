@@ -17,7 +17,7 @@ if ($result->num_rows > 0) {
         echo json_encode([
             "status" => "success", 
             "message" => "Login berhasil!",
-            "fullname" => $row['username']
+            "fullname" => $row['fullname']
         ]);
     } else {
         echo json_encode(["status" => "error", "message" => "Password salah!"]);

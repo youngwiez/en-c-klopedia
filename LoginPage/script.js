@@ -38,11 +38,12 @@ backToLoginReg.addEventListener("click", () => {
 registerForm.addEventListener("submit", async (e) => {
     e.preventDefault();
     
+    const username = document.getElementById("reg-username").value.trim();
     const fullname = document.getElementById("reg-fullname").value.trim();
     const email = document.getElementById("reg-email").value.trim();
     const password = document.getElementById("reg-password").value.trim();
 
-    if (!fullname || !email || !password) {
+    if (!username || !fullname || !email || !password) {
         alert("Harap isi semua data pendaftaran!");
         return;
     }
@@ -55,6 +56,7 @@ registerForm.addEventListener("submit", async (e) => {
                 "ngrok-skip-browser-warning": "69420"
             },
             body: JSON.stringify({
+                username: username,
                 fullname: fullname,
                 email: email,
                 password: password
